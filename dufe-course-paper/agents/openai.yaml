@@ -1,0 +1,4 @@
+interface:
+  display_name: "东北财经大学课程化考核论文"
+  short_description: "按东财课程要求选题、核实资料、制作图表、撰写并检查 Word 论文"
+  default_prompt: "请用 $dufe-course-paper 按东财课程论文要求，选取一个有证据支撑的小切口，完成论文并自查。"

@@ -1,0 +1,27 @@
+{
+  "title": "不同分母下的服务达标率",
+  "subtitle": "虚构数据排版演示",
+  "cover": {"course": "统计学", "course_id": "", "name": "", "student_id": "", "major": "", "grade": ""},
+  "abstract": "本文件仅用于测试排版，所有数字与来源均为虚构，篇幅有意缩短，不得作为论文或证据使用。用同一批办件构造两种分母，演示受理量与办结量的口径差异。",
+  "keywords": ["达标率", "统计口径", "分母"],
+  "abstract_en": "This layout test uses fictional data. It illustrates how two denominators change the reported rate for the same set of requests. It is not research evidence.",
+  "keywords_en": ["Compliance rate", "Measurement", "Denominator"],
+  "body": [
+    {"h1": "问题与口径"},
+    {"p": "同一组业务按受理量与办结量计算，所得比例是否相同？[[demo:n]]给出一组虚构的同批次记录。", "note": "仅演示脚注。虚构算例，第1页。"},
+    {"h1": "两种分母的对照"},
+    {"p": "表1记录同一批次截至考核日的情况，已到期但未办结的件数由前两列数量相减得到。"},
+    {"table": "模拟业务量表", "unit": "件", "headers": ["批次", "受理", "办结", "按时办结"], "rows": [["甲",100,90,81],["乙",100,80,76]], "widths": [1,1,1,1.4], "source": "虚构数据，仅作排版演示。"},
+    {"p": "以已办结件数为分母，甲、乙两批的按时办结率分别为90%和95%。改按全部到期受理件计算，结果如图1所示。"},
+    {"figure": "按全部到期件计算的两批达标率", "chart": {"type": "bar", "labels": ["甲批", "乙批"], "values": [81,76], "unit": "%", "decimals": 0}, "source": "按表1模拟数据计算，假设两批全部到期。"},
+    {"p": "两批的排序反转，原因是乙批未办结的比例更高。按全部到期件计算的公式如下："},
+    {"formula": "达标率 = 按时办结件数 ÷ 到期受理件数 × 100%"},
+    {"p": "分母仅含同一批次中已经到期的办件。", "flush": true},
+    {"h1": "适用边界"},
+    {"p": "前一指标只说明已办结业务的表现。后一指标还反映积压。若混入期限尚未届满的件数，便不能据此断言服务逾期。"}
+  ],
+  "appendix": [{"p": "模拟数据核算：甲批81÷90＝90%，乙批76÷80＝95%。"}],
+  "references": [{"id": "demo", "author": "虚构算例", "year": "2000", "entry": "虚构算例．2000．排版测试数据（并无此出版物，不得引用）", "locator": "本文件表1；仅测试"}],
+  "afterword": "此页仅演示后记位置和字体，不代写个人经历。",
+  "include_rubric": true
+}
